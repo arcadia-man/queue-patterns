@@ -1,2 +1,16 @@
-/node_modules
+# Dependencies
+node_modules/
+
+# Environment variables
 .env
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
